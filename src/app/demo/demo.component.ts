@@ -1,4 +1,4 @@
-import { Component, Inject, OnInit } from "@angular/core"
+import { Component, Inject, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { MatDialog } from "@angular/material/dialog"
 
 import { SensorService, CardService } from "@app/services/demo"
@@ -11,6 +11,7 @@ import { DemoHelpDialogComponent } from "./demo.help.dialog.component"
   selector: "app-demo",
   templateUrl: "./demo.component.html",
   styleUrls: ["./demo.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class DemoComponent implements OnInit {

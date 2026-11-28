@@ -1,4 +1,4 @@
-import { Component, Input } from "@angular/core"
+import { Component, Input, ChangeDetectionStrategy } from "@angular/core"
 import { Sensor, SensorType, ZigbeeDevice } from "@app/models"
 
 @Component({
@@ -6,6 +6,7 @@ import { Sensor, SensorType, ZigbeeDevice } from "@app/models"
   templateUrl: "sensor.html",
   styleUrls: ["sensor.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SensorComponent {

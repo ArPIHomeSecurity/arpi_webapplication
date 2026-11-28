@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { ActivatedRoute, Router } from "@angular/router"
 
 import { MatDialog } from "@angular/material/dialog"
@@ -30,6 +30,7 @@ const scheduleMicrotask = Promise.resolve(null)
 @Component({
   templateUrl: "./sensor-view.component.html",
   styleUrls: ["./sensor-view.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SensorViewComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

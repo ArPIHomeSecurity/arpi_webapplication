@@ -5,7 +5,7 @@ import { MatCardModule } from "@angular/material/card"
 import { MatDialog } from "@angular/material/dialog"
 import { MatIconModule } from "@angular/material/icon"
 
-import { provideHttpClient, withInterceptorsFromDi } from "@angular/common/http"
+import { provideHttpClient, withInterceptorsFromDi, withXhr } from "@angular/common/http"
 
 import { AUTHENTICATION_SERVICE } from "@app/tokens"
 
@@ -53,7 +53,7 @@ describe("LocationListComponent", () => {
           useClass: environment.configurationService
         },
         { provide: MatDialog, useValue: dialog },
-        provideHttpClient(withInterceptorsFromDi())
+        provideHttpClient(withXhr(), withInterceptorsFromDi())
       ]
     }).compileComponents()
 

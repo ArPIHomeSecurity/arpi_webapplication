@@ -1,4 +1,4 @@
-import { Component, Inject } from "@angular/core"
+import { Component, Inject, ChangeDetectionStrategy } from "@angular/core"
 
 import { ConfigurationBaseComponent } from "@app/configuration-base/configuration-base.component"
 import {
@@ -30,6 +30,7 @@ import {
   selector: "location-list",
   templateUrl: "./location-list.component.html",
   styleUrls: ["./location-list.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class LocationListComponent extends ConfigurationBaseComponent {

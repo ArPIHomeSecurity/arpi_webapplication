@@ -176,7 +176,10 @@
                   @if (getTestResult(location.id) === null || getTestResult(location.id).secondary === undefined) {
                     <mat-icon class="material-symbols-outlined" matListItemIcon>link</mat-icon>
                   }
-                  @if (getTestResult(location.id) !== null && getTestResult(location.id)?.secondary === null) {
+                  @if (
+                    getTestResult(location.id) !== null &&
+                    $safeNavigationMigration(getTestResult(location.id)?.secondary) === null
+                  ) {
                     <mat-spinner matListItemIcon diameter="16" />
                   }
                   @if (getTestResult(location.id)?.secondary === true) {

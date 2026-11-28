@@ -1,4 +1,4 @@
-import { Component } from "@angular/core"
+import { Component, ChangeDetectionStrategy } from "@angular/core"
 import { Clipboard } from "@angular/cdk/clipboard"
 import { MatDialogRef } from "@angular/material/dialog"
 import { MatSnackBar } from "@angular/material/snack-bar"
@@ -8,6 +8,7 @@ import { environment } from "@environments/environment"
   selector: "app-demo-help-dialog",
   templateUrl: "demo.help.dialog.component.html",
   styleUrls: ["demo.help.dialog.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class DemoHelpDialogComponent {

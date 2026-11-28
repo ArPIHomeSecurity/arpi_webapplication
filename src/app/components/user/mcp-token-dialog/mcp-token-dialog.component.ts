@@ -1,5 +1,5 @@
 import { Clipboard } from "@angular/cdk/clipboard"
-import { Component, Inject } from "@angular/core"
+import { Component, Inject, ChangeDetectionStrategy } from "@angular/core"
 import { MAT_DIALOG_DATA, MatDialogRef } from "@angular/material/dialog"
 import { MatSnackBar } from "@angular/material/snack-bar"
 
@@ -14,6 +14,7 @@ interface MCPTokenDialogData {
   selector: "app-mcp-token-dialog",
   templateUrl: "./mcp-token-dialog.component.html",
   styleUrls: ["./mcp-token-dialog.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class MCPTokenDialogComponent {

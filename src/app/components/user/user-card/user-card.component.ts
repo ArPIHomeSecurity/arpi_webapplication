@@ -1,4 +1,13 @@
-import { Component, EventEmitter, inject, Inject, Input, OnInit, Output } from "@angular/core"
+import {
+  Component,
+  EventEmitter,
+  inject,
+  Inject,
+  Input,
+  OnInit,
+  Output,
+  ChangeDetectionStrategy
+} from "@angular/core"
 import { MatDialog } from "@angular/material/dialog"
 import { MatSnackBar } from "@angular/material/snack-bar"
 import { QuestionDialogComponent } from "@app/components/question-dialog/question-dialog.component"
@@ -15,6 +24,7 @@ import { UserSshKeySetupDialogComponent } from "../user-ssh-key-setup/user-ssh-k
   selector: "user-card",
   templateUrl: "./user-card.component.html",
   styleUrls: ["./user-card.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class UserCardComponent implements OnInit {

@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { FormControl, FormGroup, UntypedFormBuilder, Validators } from "@angular/forms"
 import { ActivatedRoute, Router } from "@angular/router"
 
@@ -29,6 +29,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "./zone-detail.component.html",
   styleUrls: ["zone-detail.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class ZoneDetailComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

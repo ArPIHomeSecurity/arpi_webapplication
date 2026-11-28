@@ -1,4 +1,12 @@
-import { Component, ElementRef, Inject, OnDestroy, OnInit, ViewChild } from "@angular/core"
+import {
+  Component,
+  ElementRef,
+  Inject,
+  OnDestroy,
+  OnInit,
+  ViewChild,
+  ChangeDetectionStrategy
+} from "@angular/core"
 import { FormControl, FormGroup, Validators } from "@angular/forms"
 import { ActivatedRoute, Router } from "@angular/router"
 import { App as CapacitorApp } from "@capacitor/app"
@@ -14,6 +22,7 @@ import { Subscription } from "rxjs"
 @Component({
   styleUrls: ["login.component.scss"],
   templateUrl: "login.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class LoginComponent implements OnInit, OnDestroy {

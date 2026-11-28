@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { FormBuilder, FormGroup, Validators } from "@angular/forms"
 import { ActivatedRoute, Router } from "@angular/router"
 
@@ -14,6 +14,7 @@ import { environment } from "@environments/environment"
   templateUrl: "zigbee-device-detail.component.html",
   styleUrls: ["zigbee-device-detail.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class ZigbeeDeviceDetailComponent

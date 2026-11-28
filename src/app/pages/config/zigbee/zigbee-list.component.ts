@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { forkJoin, of } from "rxjs"
 
 import { MatDialog } from "@angular/material/dialog"
@@ -35,6 +35,7 @@ interface ZigbeeAttribute {
   templateUrl: "zigbee-list.component.html",
   styleUrls: ["zigbee-list.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class ZigbeeListComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

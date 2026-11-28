@@ -1,4 +1,4 @@
-import { Component, inject } from "@angular/core"
+import { Component, inject, ChangeDetectionStrategy } from "@angular/core"
 import { MatDialogRef, MAT_DIALOG_DATA } from "@angular/material/dialog"
 
 export class QuestionOptions {
@@ -17,6 +17,7 @@ export interface QuestionData {
 @Component({
   selector: "app-question-dialog",
   templateUrl: "question-dialog.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class QuestionDialogComponent {

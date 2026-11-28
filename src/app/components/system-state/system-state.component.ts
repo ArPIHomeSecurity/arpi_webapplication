@@ -1,4 +1,4 @@
-import { Component, Inject, OnInit } from "@angular/core"
+import { Component, Inject, OnInit, ChangeDetectionStrategy } from "@angular/core"
 
 import {
   ARM_TYPE,
@@ -22,6 +22,7 @@ import { AUTHENTICATION_SERVICE } from "@app/tokens"
   templateUrl: "./system-state.component.html",
   styleUrls: ["./system-state.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SystemStateComponent implements OnInit {

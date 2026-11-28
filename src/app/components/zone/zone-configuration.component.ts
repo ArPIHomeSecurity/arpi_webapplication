@@ -5,7 +5,8 @@ import {
   OnChanges,
   OnDestroy,
   Output,
-  SimpleChanges
+  SimpleChanges,
+  ChangeDetectionStrategy
 } from "@angular/core"
 import { FormGroup, Validators } from "@angular/forms"
 import { Subscription } from "rxjs"
@@ -21,6 +22,7 @@ import { positiveInteger } from "@app/utils"
   selector: "app-zone-configuration",
   templateUrl: "./zone-configuration.component.html",
   styleUrls: ["./zone-configuration.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class ZoneConfigurationComponent implements OnChanges, OnDestroy {

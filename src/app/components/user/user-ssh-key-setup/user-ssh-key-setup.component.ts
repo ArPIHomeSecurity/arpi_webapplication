@@ -1,5 +1,5 @@
 import { Clipboard } from "@angular/cdk/clipboard"
-import { Component, Inject, OnInit } from "@angular/core"
+import { Component, Inject, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { FormBuilder, FormGroup } from "@angular/forms"
 import { MAT_DIALOG_DATA, MatDialogRef } from "@angular/material/dialog"
 import { MatSnackBar } from "@angular/material/snack-bar"
@@ -13,6 +13,7 @@ import { environment } from "@environments/environment"
   selector: "app-user-ssh-key-setup",
   templateUrl: "./user-ssh-key-setup.component.html",
   styleUrl: "./user-ssh-key-setup.component.scss",
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class UserSshKeySetupDialogComponent implements OnInit {

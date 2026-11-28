@@ -98,14 +98,14 @@
                       }
                     </div>
                     @if (event.arm) {
-                      <span>{{ event.arm?.time | date: "longDate" }}</span>
+                      <span>{{ $safeNavigationMigration(event.arm?.time) | date: "longDate" }}</span>
                     }
                     @if (!event.arm) {
-                      <span>{{ event.disarm?.time | date: "longDate" }}</span>
+                      <span>{{ $safeNavigationMigration(event.disarm?.time) | date: "longDate" }}</span>
                     }
                     @if (!event.arm && !event.disarm) {
                       <span>
-                        {{ event.alert?.startTime | date: "longDate" }}
+                        {{ $safeNavigationMigration(event.alert?.startTime) | date: "longDate" }}
                       </span>
                     }
                     @if (event.alert) {
@@ -139,7 +139,7 @@
                         @if (event.arm?.userId) {
                           <li>
                             <span i18n="@@events armed by">Armed by</span>
-                            {{ getUsername(event.arm?.userId) }}
+                            {{ getUsername($safeNavigationMigration(event.arm?.userId)) }}
                             @if (event.arm?.type == armTypes.AWAY) {
                               <span i18n="@@events away">AWAY</span>
                             }
@@ -181,7 +181,9 @@
                           }
                         </ul>
                         @if (event.disarm?.userId) {
-                          <li i18n="@@events disarmed by">Disarmed by {{ getUsername(event.disarm?.userId) }}</li>
+                          <li i18n="@@events disarmed by">
+                            Disarmed by {{ getUsername($safeNavigationMigration(event.disarm?.userId)) }}
+                          </li>
                         }
                         @if (event.disarm?.keypadId) {
                           <li i18n="@@events disarmed keypad">Disarmed with keypad</li>

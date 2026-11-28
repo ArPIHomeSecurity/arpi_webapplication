@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, Inject } from "@angular/core"
+import { Component, OnInit, OnDestroy, Inject, ChangeDetectionStrategy } from "@angular/core"
 import {
   UntypedFormBuilder,
   UntypedFormControl,
@@ -34,6 +34,7 @@ export const filter = (opt: string[], value: string): string[] => {
   templateUrl: "clock.component.html",
   styleUrls: ["clock.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class ClockComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

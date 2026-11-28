@@ -1,4 +1,4 @@
-import { Component, Inject, Input, OnInit } from "@angular/core"
+import { Component, Inject, Input, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { MatSnackBar } from "@angular/material/snack-bar"
 
 import { ARM_TYPE, Area, MONITORING_STATE, Sensor, SensorType, ZigbeeDevice } from "@app/models"
@@ -9,6 +9,7 @@ import { environment } from "@environments/environment"
   selector: "component-area",
   templateUrl: "./area.html",
   styleUrls: ["./area.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class AreaComponent implements OnInit {

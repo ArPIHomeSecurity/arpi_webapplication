@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { FormGroup, ReactiveFormsModule, UntypedFormBuilder } from "@angular/forms"
 import { MatButtonModule } from "@angular/material/button"
 import { MatCheckboxModule } from "@angular/material/checkbox"
@@ -23,6 +23,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "sms-action.component.html",
   styleUrls: ["sms-action.component.scss"],
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     ReactiveFormsModule,
     MatExpansionModule,

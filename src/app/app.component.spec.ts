@@ -1,4 +1,4 @@
-import { provideHttpClient, withInterceptorsFromDi } from "@angular/common/http"
+import { provideHttpClient, withInterceptorsFromDi, withXhr } from "@angular/common/http"
 import { provideHttpClientTesting } from "@angular/common/http/testing"
 import { NO_ERRORS_SCHEMA } from "@angular/core"
 import { TestBed, waitForAsync } from "@angular/core/testing"
@@ -43,7 +43,7 @@ describe("AppComponent", () => {
       schemas: [NO_ERRORS_SCHEMA], // Countdown component doesn't produce template errors
       providers: [
         provideRouter([]),
-        provideHttpClient(withInterceptorsFromDi()),
+        provideHttpClient(withXhr(), withInterceptorsFromDi()),
         provideHttpClientTesting(),
         provideNativeDateAdapter(),
         { provide: "AlertService", useClass: environment.alertService },

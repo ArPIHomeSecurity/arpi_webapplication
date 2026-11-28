@@ -1,4 +1,4 @@
-import { Component, Inject, OnInit, ViewChild } from "@angular/core"
+import { Component, Inject, OnInit, ViewChild, ChangeDetectionStrategy } from "@angular/core"
 import { MatPaginator } from "@angular/material/paginator"
 import { forkJoin } from "rxjs"
 
@@ -28,6 +28,7 @@ interface TimelineStep {
   selector: "app-events",
   templateUrl: "./events.component.html",
   styleUrls: ["./events.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class EventsComponent implements OnInit {

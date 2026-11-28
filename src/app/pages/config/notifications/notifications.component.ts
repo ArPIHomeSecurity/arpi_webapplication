@@ -1,4 +1,13 @@
-import { Component, Inject, Input, OnDestroy, OnInit, TemplateRef, ViewChild } from "@angular/core"
+import {
+  Component,
+  Inject,
+  Input,
+  OnDestroy,
+  OnInit,
+  TemplateRef,
+  ViewChild,
+  ChangeDetectionStrategy
+} from "@angular/core"
 import { FormBuilder, FormGroup } from "@angular/forms"
 import { MatSnackBar } from "@angular/material/snack-bar"
 
@@ -25,6 +34,7 @@ const scheduleMicrotask = Promise.resolve(null)
 @Component({
   templateUrl: "notifications.component.html",
   styleUrls: ["notifications.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class NotificationsComponent

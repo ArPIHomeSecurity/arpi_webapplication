@@ -1,4 +1,4 @@
-import { provideHttpClient, withInterceptorsFromDi } from "@angular/common/http"
+import { provideHttpClient, withInterceptorsFromDi, withXhr } from "@angular/common/http"
 import { ComponentFixture, TestBed } from "@angular/core/testing"
 import { MatMenuModule } from "@angular/material/menu"
 
@@ -51,7 +51,7 @@ describe("MyUserComponent", () => {
           provide: "NotificationService",
           useClass: environment.notificationService
         },
-        provideHttpClient(withInterceptorsFromDi())
+        provideHttpClient(withXhr(), withInterceptorsFromDi())
       ]
     }).compileComponents()
 

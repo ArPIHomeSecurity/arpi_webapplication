@@ -1,5 +1,5 @@
 import { CdkDragDrop, CdkDragEnd, CdkDragStart, moveItemInArray } from "@angular/cdk/drag-drop"
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { MatDialog } from "@angular/material/dialog"
 import { MatSnackBar } from "@angular/material/snack-bar"
 
@@ -27,6 +27,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "area-list.component.html",
   styleUrls: ["area-list.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class AreaListComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

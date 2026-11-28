@@ -17,7 +17,7 @@ This project is built with Angular, Ionic, and Capacitor. It supports multiple d
 
 ## Prerequisites 🧰
 
-Install a current Node.js and npm environment, then install dependencies with npm install.
+Use a supported Node.js LTS release (24.15+ is recommended) and npm, then install dependencies with `npm ci`.
 
 
 <a href="https://www.paypal.me/gkovacs81/">

@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { Router } from "@angular/router"
 import { ConfigurationBaseComponent } from "@app/configuration-base/configuration-base.component"
 import { User } from "@app/models"
@@ -9,6 +9,7 @@ import { AUTHENTICATION_SERVICE } from "@app/tokens"
   selector: "my-user",
   standalone: false,
   templateUrl: "./my-user.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: "./my-user.component.scss"
 })
 export class MyUserComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

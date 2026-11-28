@@ -1,4 +1,4 @@
-import { Component, Inject, OnInit } from "@angular/core"
+import { Component, Inject, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { MatDialogRef, MAT_DIALOG_DATA } from "@angular/material/dialog"
 import { ConfigurationService } from "@app/services"
 import { forkJoin } from "rxjs"
@@ -7,6 +7,7 @@ import { forkJoin } from "rxjs"
   selector: "component-sms-messages-dialog",
   templateUrl: "sms-messages.component.html",
   styleUrls: ["sms-messages.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SmsMessagesDialogComponent implements OnInit {

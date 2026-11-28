@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, Inject } from "@angular/core"
+import { Component, OnInit, OnDestroy, Inject, ChangeDetectionStrategy } from "@angular/core"
 import {
   UntypedFormBuilder,
   UntypedFormControl,
@@ -34,6 +34,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "./area-detail.component.html",
   styleUrls: ["area-detail.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class AreaDetailComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

@@ -1,4 +1,4 @@
-import { Component, Inject, Input } from "@angular/core"
+import { Component, Inject, Input, ChangeDetectionStrategy } from "@angular/core"
 import { Output } from "@app/models"
 import { AppPreferencesService, OutputService } from "@app/services"
 
@@ -7,6 +7,7 @@ import { AppPreferencesService, OutputService } from "@app/services"
   templateUrl: "output.html",
   styleUrls: ["output.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class OutputComponent {

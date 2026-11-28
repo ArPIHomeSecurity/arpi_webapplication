@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from "@angular/core"
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from "@angular/core"
 import { MatButtonToggleChange } from "@angular/material/button-toggle"
 import { ARM_TYPE, MONITORING_STATE } from "@app/models"
 
@@ -7,6 +7,7 @@ import { ARM_TYPE, MONITORING_STATE } from "@app/models"
   templateUrl: "controller.html",
   styleUrls: ["controller.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class ControllerComponent {

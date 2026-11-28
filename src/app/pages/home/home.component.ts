@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { MatSnackBar } from "@angular/material/snack-bar"
 import { App as CapacitorApp } from "@capacitor/app"
 
@@ -38,6 +38,7 @@ import { CapacitorService } from "@app/services/capacitor.service"
   templateUrl: "home.component.html",
   styleUrls: ["home.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class HomeComponent implements OnInit, OnDestroy {

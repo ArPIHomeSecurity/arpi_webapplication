@@ -1,4 +1,4 @@
-import { provideHttpClient, withInterceptorsFromDi } from "@angular/common/http"
+import { provideHttpClient, withInterceptorsFromDi, withXhr } from "@angular/common/http"
 import { ComponentFixture, TestBed } from "@angular/core/testing"
 import { ActivatedRoute, Router } from "@angular/router"
 
@@ -71,7 +71,7 @@ describe("LocationDetailsComponent", () => {
           provide: "NotificationService",
           useClass: environment.notificationService
         },
-        provideHttpClient(withInterceptorsFromDi()),
+        provideHttpClient(withXhr(), withInterceptorsFromDi()),
         { provide: ActivatedRoute, useValue: { params: of({ id: "123" }) } },
         { provide: Router, useValue: { navigate: () => Promise.resolve(true) } }
       ]

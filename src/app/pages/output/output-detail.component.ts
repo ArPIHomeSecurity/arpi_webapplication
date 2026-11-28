@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, Inject } from "@angular/core"
+import { Component, OnInit, OnDestroy, Inject, ChangeDetectionStrategy } from "@angular/core"
 import { UntypedFormBuilder, FormControl, FormGroup, Validators } from "@angular/forms"
 import { ActivatedRoute, Router } from "@angular/router"
 
@@ -42,6 +42,7 @@ class ChannelOption {
   templateUrl: "./output-detail.component.html",
   styleUrls: ["output-detail.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class OutputDetailComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

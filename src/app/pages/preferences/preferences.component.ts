@@ -1,4 +1,4 @@
-import { Component } from "@angular/core"
+import { Component, ChangeDetectionStrategy } from "@angular/core"
 
 import { AppPreferencesService } from "@app/services"
 import { ThemeService } from "@app/services/theme.service"
@@ -8,6 +8,7 @@ import { redirectTo } from "@app/utils"
   selector: "app-preferences",
   templateUrl: "./preferences.component.html",
   styleUrls: ["./preferences.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class PreferencesComponent {

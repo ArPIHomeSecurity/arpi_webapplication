@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { MatDialog } from "@angular/material/dialog"
 import { MatSnackBar } from "@angular/material/snack-bar"
 
@@ -26,6 +26,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "zone-list.component.html",
   styleUrls: ["zone-list.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class ZoneListComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

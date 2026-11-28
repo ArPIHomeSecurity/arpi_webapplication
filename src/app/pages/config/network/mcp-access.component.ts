@@ -1,4 +1,4 @@
-import { Component, Inject, OnInit } from "@angular/core"
+import { Component, Inject, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { MatButtonModule } from "@angular/material/button"
 import { MatExpansionModule } from "@angular/material/expansion"
 import { MatIconModule } from "@angular/material/icon"
@@ -14,6 +14,7 @@ import { getValue } from "@app/utils"
   templateUrl: "mcp-access.component.html",
   styleUrls: ["mcp-access.component.scss"],
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     MatExpansionModule,
     MatButtonModule,

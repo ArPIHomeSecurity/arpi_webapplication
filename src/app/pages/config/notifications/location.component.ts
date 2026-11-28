@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { FormGroup, ReactiveFormsModule, UntypedFormBuilder } from "@angular/forms"
 import { MatButtonModule } from "@angular/material/button"
 import { MatExpansionModule } from "@angular/material/expansion"
@@ -21,6 +21,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "location.component.html",
   styleUrls: ["location.component.scss"],
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     ReactiveFormsModule,
     MatExpansionModule,

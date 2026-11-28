@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, Inject } from "@angular/core"
+import { Component, OnInit, OnDestroy, Inject, ChangeDetectionStrategy } from "@angular/core"
 import { FormBuilder, FormControl, FormGroup, Validators } from "@angular/forms"
 import { MatSnackBar } from "@angular/material/snack-bar"
 
@@ -17,6 +17,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "syren.component.html",
   styleUrls: ["syren.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SyrenComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

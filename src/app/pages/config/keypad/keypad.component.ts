@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, Inject } from "@angular/core"
+import { Component, OnInit, OnDestroy, Inject, ChangeDetectionStrategy } from "@angular/core"
 import {
   UntypedFormBuilder,
   UntypedFormGroup,
@@ -19,6 +19,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "keypad.component.html",
   styleUrls: ["keypad.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class KeypadComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

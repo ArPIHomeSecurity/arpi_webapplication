@@ -1,4 +1,4 @@
-import { Component, Inject } from "@angular/core"
+import { Component, Inject, ChangeDetectionStrategy } from "@angular/core"
 import { FormControl, FormGroup, Validators } from "@angular/forms"
 import { MatDialog } from "@angular/material/dialog"
 import { ActivatedRoute, Router } from "@angular/router"
@@ -29,6 +29,7 @@ export function getLocationPort(location: { port: string; protocol: string }): n
   selector: "app-location-details",
   templateUrl: "./location-details.component.html",
   styleUrls: ["./location-details.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class LocationDetailsComponent {

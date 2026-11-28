@@ -1,4 +1,4 @@
-import { Component, Inject, Input, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, Input, OnDestroy, OnInit, ChangeDetectionStrategy } from "@angular/core"
 
 import { CdkDragDrop, CdkDragStart, moveItemInArray } from "@angular/cdk/drag-drop"
 import { MatDialog } from "@angular/material/dialog"
@@ -36,6 +36,7 @@ const scheduleMicrotask = Promise.resolve(null)
   templateUrl: "output-list.component.html",
   styleUrls: ["output-list.component.scss"],
   providers: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class OutputListComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {

@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from "@angular/core"
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from "@angular/core"
 
 import { MONITORING_STATE, Sensor } from "@app/models"
 
@@ -13,6 +13,7 @@ export interface SensorAttribute {
   selector: "app-sensor-card",
   templateUrl: "./sensor-card.component.html",
   styleUrls: ["./sensor-card.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SensorCardComponent {

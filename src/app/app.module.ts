@@ -1,7 +1,12 @@
 // animation for material design
 import { ClipboardModule } from "@angular/cdk/clipboard"
 import { DragDropModule } from "@angular/cdk/drag-drop"
-import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from "@angular/common/http"
+import {
+  HTTP_INTERCEPTORS,
+  provideHttpClient,
+  withInterceptorsFromDi,
+  withXhr
+} from "@angular/common/http"
 import { NgModule, provideAppInitializer } from "@angular/core"
 import { FormsModule, ReactiveFormsModule } from "@angular/forms"
 import { MatAutocompleteModule } from "@angular/material/autocomplete"
@@ -226,7 +231,7 @@ import { CapacitorService } from "./services/capacitor.service"
     { provide: "ZigbeeService", useClass: environment.zigbeeService },
     { provide: "ZoneService", useClass: environment.zoneService },
     { provide: HTTP_INTERCEPTORS, useClass: AppHttpInterceptor, multi: true },
-    provideHttpClient(withInterceptorsFromDi()),
+    provideHttpClient(withXhr(), withInterceptorsFromDi()),
     provideAppInitializer(configureBackend)
   ]
 })

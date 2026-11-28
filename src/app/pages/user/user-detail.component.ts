@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, Inject } from "@angular/core"
+import { Component, OnInit, OnDestroy, Inject, ChangeDetectionStrategy } from "@angular/core"
 import { FormBuilder, FormControl, FormGroup, Validators } from "@angular/forms"
 import { MatDialog } from "@angular/material/dialog"
 import { MatSnackBar } from "@angular/material/snack-bar"
@@ -26,6 +26,7 @@ const scheduleMicrotask = Promise.resolve(null)
 @Component({
   templateUrl: "./user-detail.component.html",
   styleUrls: ["user-detail.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class UserDetailComponent extends ConfigurationBaseComponent implements OnInit, OnDestroy {
