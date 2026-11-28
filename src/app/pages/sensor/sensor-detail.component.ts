@@ -524,9 +524,9 @@ export class SensorDetailComponent extends ConfigurationBaseComponent implements
       .map(entity => entity.entityId)
     return (
       entityIds.length === 0 ||
-      entityIds.every(entityId =>
-        (this.sensor?.zigbeeDeviceId === device.id &&
-          this.sensor.zigbeeEntityId === entityId) ||
+      entityIds.every(
+        entityId =>
+          (this.sensor?.zigbeeDeviceId === device.id && this.sensor.zigbeeEntityId === entityId) ||
           (this.sensors?.some(
             sensor =>
               sensor.id !== this.sensor?.id &&
@@ -540,9 +540,7 @@ export class SensorDetailComponent extends ConfigurationBaseComponent implements
 
   get zigbeeEntities(): ZigbeeEntity[] {
     return (this.selectedZigbeeDevice?.metadata?.entities ?? []).filter(
-      entity =>
-        entity.platform === "binary_sensor" &&
-        !this.isZigbeeEntityDisabled(entity)
+      entity => entity.platform === "binary_sensor" && !this.isZigbeeEntityDisabled(entity)
     )
   }
 

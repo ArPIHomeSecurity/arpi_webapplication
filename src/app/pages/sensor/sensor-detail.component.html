@@ -72,10 +72,7 @@
                 placeholder="Entity"
                 (selectionChange)="onZigbeeEntityChanged()"
               >
-                @for (
-                  entity of zigbeeEntities;
-                  track entity.entityId
-                ) {
+                @for (entity of zigbeeEntities; track entity.entityId) {
                   <mat-option [value]="entity">
                     {{ zigbeeEntityLabel(entity) }}
                   </mat-option>

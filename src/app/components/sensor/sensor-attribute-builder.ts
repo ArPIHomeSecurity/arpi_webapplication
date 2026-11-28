@@ -35,9 +35,7 @@ export function buildSensorAttributes(
   const zigbeeEntity = zigbeeDevice?.metadata?.entities?.find(
     entity => entity.entityId === sensor.zigbeeEntityId
   )
-  const zigbeeEntityName = zigbeeEntity
-    ? getZigbeeEntityLabel(zigbeeEntity)
-    : undefined
+  const zigbeeEntityName = zigbeeEntity ? getZigbeeEntityLabel(zigbeeEntity) : undefined
 
   attributes.push({
     icon: sensor.zigbeeDeviceId != null ? "wifi" : "label",

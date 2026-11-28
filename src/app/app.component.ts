@@ -199,9 +199,7 @@ export class AppComponent implements OnInit {
 
   private isRedirectMessageDismissed() {
     const dismissedCookie = `${AppComponent.REDIRECT_MESSAGE_COOKIE}=true`
-    return this.document.cookie
-      .split(";")
-      .some(cookie => cookie.trim() === dismissedCookie)
+    return this.document.cookie.split(";").some(cookie => cookie.trim() === dismissedCookie)
   }
 
   isAdminUser() {
