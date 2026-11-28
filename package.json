@@ -81,7 +81,7 @@
     "@angular-eslint/template-parser": "^22.8.0",
     "@angular/cli": "^22.3.0",
     "@angular/language-service": "^22.3.0",
-    "@capacitor/assets": "^3.0.5",
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^8.0.0",
     "@eslint/js": "^9.29.0",
     "@types/crypto-js": "^4.2.2",
@@ -132,8 +132,7 @@
   },
   "overrides": {
     "@capacitor/assets": {
-      "@capacitor/cli": "$@capacitor/cli",
-      "sharp": "0.35.4"
+      "@capacitor/cli": "$@capacitor/cli"
     },
     "uuid": "11.1.1"
   }
