@@ -316,18 +316,20 @@ export class AppComponent implements OnInit {
       "output/add": "en/latest/end_users/outputs/#edit-output",
       output: "en/latest/end_users/outputs/#edit-output",
       sensors: "en/latest/end_users/sensors/",
-      "sensor/add": "en/latest/end_users/sensors/#edit-area",
-      sensor: "en/latest/end_users/sensors/#edit-area",
+      "sensor/add": "en/latest/end_users/sensors/#edit-sensor",
+      sensor: "en/latest/end_users/sensors/#edit-sensor",
       users: "en/latest/end_users/users/",
       "user/add": "en/latest/end_users/users/#edit-user",
       user: "en/latest/end_users/users/#edit-user",
+      "my-user": "en/latest/end_users/users/#my-user",
+      "user/my-user": "en/latest/end_users/users/#my-user",
       zones: "en/latest/end_users/zones/",
       "zone/add": "en/latest/end_users/zones/#edit-zone",
       zone: "en/latest/end_users/zones/#edit-zone",
 
       "config/syren": "en/latest/end_users/syren/",
       "config/keypad": "en/latest/end_users/keypad/",
-      "config/notifications/": "en/latest/end_users/notifications/",
+      "config/notifications": "en/latest/end_users/notifications/",
       "config/network": "en/latest/end_users/network/",
       "config/clock": "en/latest/end_users/clock/"
     }
