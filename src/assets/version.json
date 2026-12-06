@@ -1,9 +1,9 @@
 {
-  "version": "v2.1.0:05f9c4a",
+  "version": "v2.2.0:031b7b0",
   "major": 2,
-  "minor": 1,
+  "minor": 2,
   "patch": 0,
   "prerelease": null,
   "prerelease_num": null,
-  "commit_id": "05f9c4a"
+  "commit_id": "031b7b0"
 }

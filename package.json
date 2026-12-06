@@ -1,6 +1,6 @@
 {
   "name": "argus",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "license": "Argus 2018",
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
