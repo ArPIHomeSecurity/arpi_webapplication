@@ -327,6 +327,7 @@ export class AppComponent implements OnInit {
       "zone/add": "en/latest/end_users/zones/#edit-zone",
       zone: "en/latest/end_users/zones/#edit-zone",
 
+      "config/zigbee": "en/latest/end_users/zigbee/",
       "config/syren": "en/latest/end_users/syren/",
       "config/keypad": "en/latest/end_users/keypad/",
       "config/notifications": "en/latest/end_users/notifications/",
